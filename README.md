@@ -2,18 +2,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:7f1010,100:dc2626&height=200&section=header&text=x9saiff&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20CREATE&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Animated red black banner"/>
+<img src="./banner.gif" width="100%" alt="Welcome to my GitHub. Saif, Android developer in progress" />
 
-# 👋 Hey, I'm x9saiff
+<br/>
 
-### Developer in Progress | Tech Enthusiast
+<a href="https://github.com/x9saiff"><img src="https://img.shields.io/badge/GitHub-x9saiff-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/x9saiff/Habitflow"><img src="https://img.shields.io/badge/Project-HabitFlow-DC2626?style=for-the-badge&logo=android&logoColor=white" alt="HabitFlow" /></a>
+<img src="https://komarev.com/ghpvc/?username=x9saiff&style=for-the-badge&color=7f1010&label=VIEWS" alt="Profile views" />
 
-**Coding • Web Development • Android • Cybersecurity • AI**
-
-<img src="https://komarev.com/ghpvc/?username=x9saiff&style=for-the-badge&color=dc2626&label=PROFILE+VIEWS" alt="Profile views"/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-111111?style=for-the-badge&logo=github)](https://github.com/x9saiff)
-[![Repositories](https://img.shields.io/badge/My-Projects-7f1d1d?style=for-the-badge&logo=github)](https://github.com/x9saiff?tab=repositories)
+<!-- SOCIALS: add your links here -->
 
 </div>
 
@@ -21,97 +18,55 @@
 
 ## 🧑‍💻 About Me
 
-- 💻 Exploring programming and software development.
-- 🌐 Interested in modern web development.
-- 📱 Exploring Android development with Kotlin and Jetpack Compose.
-- 🛡️ Learning ethical and defensive cybersecurity.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Learning by building projects and experimenting with technology.
-
-> "Dream big. Build smart. Never stop learning."
+- 📱 Building Android apps with **Kotlin** and **Jetpack Compose**
+- 🌐 Learning modern web development
+- 🛡️ Learning ethical and defensive cybersecurity
+- 🤖 Exploring AI and machine learning
 
 ---
 
-## 🧰 Technology & Interests
+## 🚀 Featured Project
 
 <div align="center">
 
-### 📱 Android Development
+### [HabitFlow](https://github.com/x9saiff/Habitflow)
 
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,android" alt="Android development icons"/>
+**Offline-first habit, routine, task, focus and hydration companion for Android**
 
-**Kotlin • Jetpack Compose • Android Studio**
+<img src="https://raw.githubusercontent.com/x9saiff/Habitflow/main/assets/screenshots/home.jpg" width="30%" alt="HabitFlow home screen" />
+<img src="https://raw.githubusercontent.com/x9saiff/Habitflow/main/assets/screenshots/habits.jpg" width="30%" alt="HabitFlow habits screen" />
+<img src="https://raw.githubusercontent.com/x9saiff/Habitflow/main/assets/screenshots/hydration.jpg" width="30%" alt="HabitFlow hydration screen" />
 
-### 🌐 Web Development
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs" alt="Web development icons"/>
-
-**Frontend • Backend • Responsive Design**
-
-### 💻 Programming
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c" alt="Programming icons"/>
-
-### 🤖 AI & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" alt="AI and machine learning icons"/>
-
-### 🛡️ Cybersecurity
-
-<img src="https://skillicons.dev/icons?i=linux,bash,git" alt="Security and development tools"/>
+<a href="https://github.com/x9saiff/Habitflow"><img src="https://img.shields.io/badge/View-Source-111111?style=for-the-badge&logo=github" alt="View source" /></a>
+<a href="https://github.com/x9saiff/Habitflow/releases/latest"><img src="https://img.shields.io/badge/Download-Latest_Release-DC2626?style=for-the-badge&logo=android&logoColor=white" alt="Download latest release" /></a>
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 🧰 Tech Stack
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=x9saiff&show_icons=true&theme=transparent&hide_border=true&title_color=ff4444&icon_color=ff4444&text_color=c9d1d9" alt="GitHub statistics"/>
+**Building with**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=x9saiff&layout=compact&theme=transparent&hide_border=true&title_color=ff4444&text_color=c9d1d9" alt="Most used languages"/>
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,git,github" alt="Kotlin, Android Studio, Git, GitHub" />
 
-<img src="https://streak-stats.demolab.com?user=x9saiff&theme=transparent&hide_border=true&ring=dc2626&fire=dc2626&currStreakLabel=ff4444" alt="GitHub contribution streak"/>
+**Currently learning**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,python,linux" alt="HTML, CSS, JavaScript, React, Python, Linux" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 📊 GitHub Activity
 
 <div align="center">
 
-[![Repositories](https://github-readme-stats.vercel.app/api/pin/?username=x9saiff&repo=x9saiff&theme=transparent&hide_border=true&title_color=ff4444)](https://github.com/x9saiff?tab=repositories)
-
-**More projects coming soon!**
-
-[Explore all repositories →](https://github.com/x9saiff?tab=repositories)
-
-</div>
-
----
-
-## 🌱 Current Learning Goals
-
-- [ ] Improve programming fundamentals.
-- [ ] Build Android apps using Jetpack Compose.
-- [ ] Develop modern web applications.
-- [ ] Learn cybersecurity fundamentals responsibly.
-- [ ] Explore AI and machine learning.
-- [ ] Build and publish useful projects.
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/x9saiff">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-
-<!-- Add your verified LinkedIn, Instagram, email and portfolio links here. -->
+<img src="https://streak-stats.demolab.com?user=x9saiff&theme=transparent&hide_border=true&ring=DC2626&fire=DC2626&currStreakLabel=DC2626" alt="Contribution streak" />
 
 </div>
 
@@ -119,8 +74,8 @@
 
 <div align="center">
 
-### 🔴 KEEP BUILDING. KEEP LEARNING. 🔴
+**“Dream big. Build smart. Never stop learning.”**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,50:7f1010,100:090909&height=110&section=footer" width="100%" alt="Animated footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,50:7f1010,100:090909&height=110&section=footer" width="100%" alt="" />
 
 </div>
